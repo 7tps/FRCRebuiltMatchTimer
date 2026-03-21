@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="80" fill="#0a0a0a"/>
+  <!-- Clock circle -->
+  <circle cx="256" cy="240" r="150" fill="none" stroke="#4a9eff" stroke-width="20"/>
+  <!-- Clock hands -->
+  <line x1="256" y1="240" x2="256" y2="130" stroke="#4a9eff" stroke-width="16" stroke-linecap="round"/>
+  <line x1="256" y1="240" x2="330" y2="280" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+  <!-- Center dot -->
+  <circle cx="256" cy="240" r="12" fill="#4a9eff"/>
+  <!-- DC label -->
+  <text x="256" y="435" font-family="Arial, sans-serif" font-size="72" font-weight="900" fill="#4a9eff" text-anchor="middle" letter-spacing="8">DC</text>
+</svg>
